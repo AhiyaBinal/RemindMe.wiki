@@ -6,7 +6,7 @@ RemindMe app is a simple example of database connectivity by storing details of 
 Xcode 13 or above
 
 
-#Configuration
+# Configuration
 Steps to implement PageViewController , Json Parsing and Share Functionality
 DisplayDataList Controller
 Display list of your contacts by implementing UITableViewDelegate, UITableViewDataSource delegated methods which are numberOfRowsInSection, cellForRowAt, commitForRowAt, didSelectRowAt
