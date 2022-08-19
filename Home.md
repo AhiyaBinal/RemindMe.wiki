@@ -1,9 +1,8 @@
 
-
-#Introduction
+# Introduction
 RemindMe app is a simple example of database connectivity by storing details of your friend.
 
-#Requirements
+# Requirements
 Xcode 13 or above
 
 
